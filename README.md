@@ -1,15 +1,37 @@
-# Infraestrutura como Código - Linux
+# Infraestrutura como Código com Bash
 
-## 📌 Descrição
-Este projeto tem como objetivo automatizar a criação de usuários, grupos, diretórios e permissões no Linux utilizando um script Bash.
+## 📌 Sobre o Projeto
+Este projeto faz parte da formação Linux Fundamentals da DIO e tem como objetivo automatizar a criação de usuários, grupos, diretórios e permissões em um sistema Linux utilizando um script Bash.
 
-## 🛠️ O que o script faz
-- Cria os diretórios: public, admin, ven e sec
-- Cria os grupos: GRP_ADM, GRP_VEN e GRP_SEC
-- Cria usuários e associa aos seus respectivos grupos
-- Aplica permissões adequadas em cada diretório
+## 🛠️ Tecnologias Utilizadas
+- Shell Script (Bash)
+- Linux
 
-## ▶️ Como executar
+## 📂 Estrutura Criada
+
+- Diretórios:
+  - /public
+  - /admin
+  - /ven
+  - /sec
+
+- Grupos:
+  - GRP_ADM
+  - GRP_VEN
+  - GRP_SEC
+
+- Usuários:
+  - GRP_ADM: carlos, maria, joao
+  - GRP_VEN: debora, sebastiana, roberto
+  - GRP_SEC: josefina, amanda, rogerio
+
+## 🔐 Permissões
+- /public → 777
+- /admin → 770 (GRP_ADM)
+- /ven → 770 (GRP_VEN)
+- /sec → 770 (GRP_SEC)
+
+## ▶️ Como Executar
 
 ```bash
 chmod +x cria_estrutura.sh
